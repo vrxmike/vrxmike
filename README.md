@@ -109,24 +109,24 @@ Building scalable, secure, cloud-native applications — from low-level systems 
 <!-- START_STATS -->
 | Metric | Count |
 | :--- | :--- |
-| 🔥 Total Contributions (Past Year) | 8,625 |
+| 🔥 Total Contributions (Past Year) | 8,654 |
 | 📚 Total Repositories | 139 |
 | ⭐ Total Stars | 47 |
 | 🍴 Total Forks | 5 |
-| 💻 Total Commits | 4618 |
+| 💻 Total Commits | 4647 |
 | 🔄 Pull Requests | 3870 |
 | 🐛 Issues Created | 40 |
 
 ### 🏆 Top Languages
 ```text
-Python       ████████░░░░░░░░░░░░  42.23%
-HTML         ████░░░░░░░░░░░░░░░░  22.45%
-TypeScript   ████░░░░░░░░░░░░░░░░  22.35%
+Python       ████████░░░░░░░░░░░░  42.13%
+TypeScript   ████░░░░░░░░░░░░░░░░  22.53%
+HTML         ████░░░░░░░░░░░░░░░░  22.39%
 JavaScript   █░░░░░░░░░░░░░░░░░░░   6.32%
-Go           ░░░░░░░░░░░░░░░░░░░░   1.19%
+Go           ░░░░░░░░░░░░░░░░░░░░   1.18%
 ```
 
-*(Last updated: December 01, 2026 (inc. private))*
+*(Last updated: December 02, 2026 (inc. private))*
 <!-- END_STATS -->
 
 ### 🛡️ Engineering Insights
@@ -152,7 +152,7 @@ Go           ░░░░░░░░░░░░░░░░░░░░   1.19
 <!-- START_PROJECTS -->
 | System / Platform | Scope & Access | Architecture & Engineering Highlights | Stack & Activity |
 | :--- | :--- | :--- | :--- |
-| **FITECHKE**<br/><sub>Luxury Apple Retailer & Lipa Pole Pole Ecosystem</sub> | 🌐 [**Live**](https://www.fitech.co.ke)<br/>`🔒 Private` | Dual Next.js 16.2 storefront & SSR admin portal, Appwrite TablesDB (8 tables), 3-shield zero-quota SWR/SSG cache, Node 22 installment guard & SasaPay M-Pesa STK webhooks. | `TypeScript` `Next.js 16` `Appwrite` `FCM`<br/>*(Updated Nov 2026)* |
+| **FITECHKE**<br/><sub>Luxury Apple Retailer & Lipa Pole Pole Ecosystem</sub> | 🌐 [**Live**](https://www.fitech.co.ke)<br/>`🔒 Private` | Dual Next.js 16.2 storefront & SSR admin portal, Appwrite TablesDB (8 tables), 3-shield zero-quota SWR/SSG cache, Node 22 installment guard & SasaPay M-Pesa STK webhooks. | `TypeScript` `Next.js 16` `Appwrite` `FCM`<br/>*(Updated Dec 2026)* |
 | **Mach Interiors / Pazia World**<br/><sub>Interior Fabric & Window Styling E-Commerce</sub> | 🌐 [**Live**](https://www.paziaworld.com)<br/>`🔒 Private` | Next.js fabric storefront (`paziaworld`) backed by Appwrite Cloud with Python multi-tenant catalog migration/seeding pipelines and 3D/motion product views. | `TypeScript` `Next.js` `Appwrite` `Python`<br/>*(Updated Nov 2026)* |
 | **Mo Interiors KE**<br/><sub>Immersive 3D Interior Design Webstore</sub> | 🌐 [**Live**](https://mointeriorske.com)<br/>`🔒 Private` | Next.js 16 webstore transforming social catalog media via AI ingestion into 3D-visualizable spatial products (Three.js/R3F) on a `moi_` multi-tenant Appwrite backend. | `TypeScript` `Next.js 16` `Three.js` `Appwrite`<br/>*(Updated Sep 2026)* |
 | **Promethean MEP Works**<br/><sub>B2B MEP Engineering Corporate Portal</sub> | 🌐 [**Live**](https://promethean-beta.appwrite.network)<br/>`🔒 Private` | Enterprise engineering portal for East Africa's MEP contractor (since 1953) featuring Next.js 16 RSC, Three.js/R3F postprocessing scenes, and custom CSS design tokens. | `TypeScript` `Next.js 16` `Three.js` `Framer Motion`<br/>*(Updated Jun 2026)* |
