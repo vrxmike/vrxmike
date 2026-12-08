@@ -109,21 +109,21 @@ Building scalable, secure, cloud-native applications — from low-level systems 
 <!-- START_STATS -->
 | Metric | Count |
 | :--- | :--- |
-| 🔥 Total Contributions (Past Year) | 8,675 |
+| 🔥 Total Contributions (Past Year) | 8,689 |
 | 📚 Total Repositories | 139 |
 | ⭐ Total Stars | 47 |
 | 🍴 Total Forks | 5 |
-| 💻 Total Commits | 4668 |
+| 💻 Total Commits | 4682 |
 | 🔄 Pull Requests | 3870 |
 | 🐛 Issues Created | 40 |
 
 ### 🏆 Top Languages
 ```text
-Python       ████████░░░░░░░░░░░░  41.86%
-TypeScript   ████░░░░░░░░░░░░░░░░  22.77%
-HTML         ████░░░░░░░░░░░░░░░░  22.42%
-JavaScript   █░░░░░░░░░░░░░░░░░░░   6.35%
-Go           ░░░░░░░░░░░░░░░░░░░░   1.18%
+Python       ████████░░░░░░░░░░░░  41.69%
+TypeScript   ████░░░░░░░░░░░░░░░░  23.12%
+HTML         ████░░░░░░░░░░░░░░░░  22.30%
+JavaScript   █░░░░░░░░░░░░░░░░░░░   6.33%
+Go           ░░░░░░░░░░░░░░░░░░░░   1.17%
 ```
 
 *(Last updated: December 07, 2026 (inc. private))*
