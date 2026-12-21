@@ -130,7 +130,7 @@
     "badge": "3D Spatial & Geospatial Interactive SPA",
     "status": "building",
     "stage": "🚧 Building",
-    "live_url": "https://trinity.appwrite.network",
+    "live_url": "https://trinity.appwrite.network/",
     "gist_id": "66eac17acf96ad1309ac96bd96dec0db",
     "gist_url": "https://gist.github.com/vrxmike/66eac17acf96ad1309ac96bd96dec0db",
     "highlights": "Cinematic interactive SPA featuring a Three.js 3D spatial engine, GSAP motion transitions, Leaflet/Turf.js geospatial views, and Appwrite Sites deployment.",
