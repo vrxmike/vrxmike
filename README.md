@@ -109,19 +109,19 @@ Building scalable, secure, cloud-native applications — from low-level systems 
 <!-- START_STATS -->
 | Metric | Count |
 | :--- | :--- |
-| 🔥 Total Contributions (Past Year) | 8,940 |
+| 🔥 Total Contributions (Past Year) | 8,965 |
 | 📚 Total Repositories | 142 |
 | ⭐ Total Stars | 47 |
 | 🍴 Total Forks | 5 |
-| 💻 Total Commits | 4931 |
+| 💻 Total Commits | 4956 |
 | 🔄 Pull Requests | 3871 |
 | 🐛 Issues Created | 40 |
 
 ### 🏆 Top Languages
 ```text
-Python       ████████░░░░░░░░░░░░  40.83%
-TypeScript   ████░░░░░░░░░░░░░░░░  24.47%
-HTML         ████░░░░░░░░░░░░░░░░  21.85%
+Python       ████████░░░░░░░░░░░░  40.82%
+TypeScript   ████░░░░░░░░░░░░░░░░  24.50%
+HTML         ████░░░░░░░░░░░░░░░░  21.83%
 JavaScript   █░░░░░░░░░░░░░░░░░░░   6.43%
 Go           ░░░░░░░░░░░░░░░░░░░░   1.14%
 ```
@@ -156,7 +156,7 @@ Go           ░░░░░░░░░░░░░░░░░░░░   1.14
 | **Mach Interiors / Pazia World**<br/><sub>Interior Fabric & Window Styling E-Commerce</sub> | 🌐 [**Live**](https://www.paziaworld.com)<br/>`🔒 Private` | Next.js fabric storefront (`paziaworld`) backed by Appwrite Cloud with Python multi-tenant catalog migration/seeding pipelines and 3D/motion product views. | `TypeScript` `Next.js` `Appwrite` `Python`<br/>*(Updated Dec 2026)* |
 | **Mo Interiors KE**<br/><sub>Immersive 3D Interior Design Webstore</sub> | 🌐 [**Live**](https://mointeriorske.com)<br/>`🔒 Private` | Next.js 16 webstore transforming social catalog media via AI ingestion into 3D-visualizable spatial products (Three.js/R3F) on a `moi_` multi-tenant Appwrite backend. | `TypeScript` `Next.js 16` `Three.js` `Appwrite`<br/>*(Updated Dec 2026)* |
 | **Promethean MEP Works**<br/><sub>B2B MEP Engineering Corporate Portal</sub> | 🌐 [**Live**](https://promethean-beta.appwrite.network)<br/>`🔒 Private` | Enterprise engineering portal for East Africa's MEP contractor (since 1953) featuring Next.js 16 RSC, Three.js/R3F postprocessing scenes, and custom CSS design tokens. | `TypeScript` `Next.js 16` `Three.js` `Framer Motion`<br/>*(Updated Jun 2026)* |
-| **Casa Gamma**<br/><sub>Luxury Hospitality Sanctuary Monorepo</sub> | 🌐 [**Live**](https://www.casagammaliving.com)<br/>`🔒 Private` | Monorepo pairing `public-site` (Next.js 16 + MapLibre/Deck.gl + Three.js) with `admin-dashboard` (Clerk) and 4 Appwrite serverless functions for identity sync & FCM alerts. | `TypeScript` `Next.js 16` `Clerk` `Appwrite`<br/>*(Updated Oct 2026)* |
+| **Casa Gamma**<br/><sub>Luxury Hospitality Sanctuary Monorepo</sub> | 🌐 [**Live**](https://www.casagammaliving.com)<br/>`🔒 Private` | Monorepo pairing `public-site` (Next.js 16 + MapLibre/Deck.gl + Three.js) with `admin-dashboard` (Clerk) and 4 Appwrite serverless functions for identity sync & FCM alerts. | `TypeScript` `Next.js 16` `Clerk` `Appwrite`<br/>*(Updated Dec 2026)* |
 | **Northern Vision CBO (NVCBO)**<br/><sub>Community Development & Portal</sub> | 🌐 [**Live**](https://northernvisionke.org)<br/>📖 [**Wiki**](https://github.com/vrxmike/nvcbo-landing-page/wiki)<br/>`🌐 Public` | Official web portal and community hub for Northern Vision CBO, featuring impact reporting hubs, automated newsletter delivery (`nvcbo-newsletter`), and full project documentation in the repository Wiki. | `HTML5` `TypeScript` `Tailwind CSS`<br/>*(Updated Nov 2026)* |
 | **Alvin Mike Portfolio**<br/><sub>Personal Portfolio & Interactive Identity Hub</sub> | 🌐 [**Live**](https://alvinmike.tech)<br/>`🔒 Private` | Official portfolio website (`apps/portfolio`), architected with Next.js 16, React 19, Three.js 3D canvas, Radix UI command palette (`CMD+K`), and Appwrite Cloud edge delivery. | `TypeScript` `Next.js 16` `Three.js` `Appwrite`<br/>*(Updated Dec 2026)* |
 | **AI Interview Generator**<br/><sub>Serverless Technical Screen Engine</sub> | 🌐 [**Live**](https://ai-interview-generator.appwrite.network)<br/>`🔒 Private` | Serverless Next.js 16 + Appwrite Cloud Function orchestrating Google Gemini & GitHub Models (`GPT-4o-mini`) with zero client-side token exposure and prompt-injection guards. | `TypeScript` `Next.js 16` `Gemini API` `Appwrite`<br/>*(Updated Nov 2026)* |
