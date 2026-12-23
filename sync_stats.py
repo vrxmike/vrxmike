@@ -397,6 +397,7 @@ def render_featured_projects(user_data: dict, status_filter: str = "production")
         repo_name = p.get("repo", "")
         stage = p.get("stage")
         live_url = p.get("live_url")
+        live_url_enabled = p.get("live_url_enabled", True)
         wiki_url = p.get("wiki_url")
         gist_url = p.get("gist_url")
         highlights = p.get("highlights", "")
@@ -415,7 +416,10 @@ def render_featured_projects(user_data: dict, status_filter: str = "production")
         # Format Access / Scope Column
         access_parts = []
         if live_url:
-            access_parts.append(f"🌐 [**Live**]({live_url})")
+            if live_url_enabled:
+                access_parts.append(f"🌐 [**Live**]({live_url})")
+            else:
+                access_parts.append("🌐 **Live** *(temporarily disabled)*")
         if wiki_url:
             access_parts.append(f"📖 [**Wiki**]({wiki_url})")
         elif not is_private and repo_name:
