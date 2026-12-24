@@ -109,24 +109,24 @@ Building scalable, secure, cloud-native applications — from low-level systems 
 <!-- START_STATS -->
 | Metric | Count |
 | :--- | :--- |
-| 🔥 Total Contributions (Past Year) | 8,973 |
-| 📚 Total Repositories | 142 |
+| 🔥 Total Contributions (Past Year) | 8,987 |
+| 📚 Total Repositories | 143 |
 | ⭐ Total Stars | 47 |
 | 🍴 Total Forks | 5 |
-| 💻 Total Commits | 4964 |
+| 💻 Total Commits | 4977 |
 | 🔄 Pull Requests | 3871 |
 | 🐛 Issues Created | 40 |
 
 ### 🏆 Top Languages
 ```text
-Python       ████████░░░░░░░░░░░░  40.80%
+Python       ████████░░░░░░░░░░░░  40.84%
 TypeScript   ████░░░░░░░░░░░░░░░░  24.53%
-HTML         ████░░░░░░░░░░░░░░░░  21.83%
-JavaScript   █░░░░░░░░░░░░░░░░░░░   6.43%
-Go           ░░░░░░░░░░░░░░░░░░░░   1.14%
+HTML         ████░░░░░░░░░░░░░░░░  21.81%
+JavaScript   █░░░░░░░░░░░░░░░░░░░   6.42%
+Go           ░░░░░░░░░░░░░░░░░░░░   1.13%
 ```
 
-*(Last updated: December 22, 2026 (inc. private))*
+*(Last updated: December 24, 2026 (inc. private))*
 <!-- END_STATS -->
 
 ### 🛡️ Engineering Insights
@@ -159,7 +159,7 @@ Go           ░░░░░░░░░░░░░░░░░░░░   1.14
 | **Casa Gamma**<br/><sub>Luxury Hospitality Sanctuary Monorepo</sub> | 🌐 [**Live**](https://www.casagammaliving.com)<br/>`🔒 Private` | Monorepo pairing `public-site` (Next.js 16 + MapLibre/Deck.gl + Three.js) with `admin-dashboard` (Clerk) and 4 Appwrite serverless functions for identity sync & FCM alerts. | `TypeScript` `Next.js 16` `Clerk` `Appwrite`<br/>*(Updated Dec 2026)* |
 | **Northern Vision CBO (NVCBO)**<br/><sub>Community Development & Portal</sub> | 🌐 [**Live**](https://northernvisionke.org)<br/>📖 [**Wiki**](https://github.com/vrxmike/nvcbo-landing-page/wiki)<br/>`🌐 Public` | Official web portal and community hub for Northern Vision CBO, featuring impact reporting hubs, automated newsletter delivery (`nvcbo-newsletter`), and full project documentation in the repository Wiki. | `HTML5` `TypeScript` `Tailwind CSS`<br/>*(Updated Nov 2026)* |
 | **Alvin Mike Portfolio**<br/><sub>Personal Portfolio & Interactive Identity Hub</sub> | 🌐 [**Live**](https://alvinmike.tech)<br/>`🔒 Private` | Official portfolio website (`apps/portfolio`), architected with Next.js 16, React 19, Three.js 3D canvas, Radix UI command palette (`CMD+K`), and Appwrite Cloud edge delivery. | `TypeScript` `Next.js 16` `Three.js` `Appwrite`<br/>*(Updated Dec 2026)* |
-| **AI Interview Generator**<br/><sub>Serverless Technical Screen Engine</sub> | 🌐 [**Live**](https://ai-interview-generator.appwrite.network)<br/>`🔒 Private` | Serverless Next.js 16 + Appwrite Cloud Function orchestrating Google Gemini & GitHub Models (`GPT-4o-mini`) with zero client-side token exposure and prompt-injection guards. | `TypeScript` `Next.js 16` `Gemini API` `Appwrite`<br/>*(Updated Nov 2026)* |
+| **AI Interview Generator**<br/><sub>Serverless Technical Screen Engine</sub> | 🌐 [**Live**](https://ai-interview-generator.appwrite.network)<br/>`🔒 Private` | Serverless Next.js 16 + Appwrite Cloud Function orchestrating Google Gemini & GitHub Models (`GPT-4o-mini`) with zero client-side token exposure and prompt-injection guards. | `TypeScript` `Next.js 16` `Gemini API` `Appwrite`<br/>*(Updated Dec 2026)* |
 | **BlessedHands AI**<br/><sub>WebGPU AR Beauty & Virtual Try-On</sub> | 🌐 [**Live**](https://blessedhands-beta.appwrite.network/)<br/>`🔒 Private` | Luxury beauty & styling platform merging real-time MediaPipe facial landmark tracking and Three.js/R3F virtual try-on with Appwrite booking & Zustand checkout. | `TypeScript` `MediaPipe` `Three.js` `Appwrite`<br/>*(Updated Apr 2026)* |
 | **BytesFang Technologies Monorepo**<br/><sub>Portfolio & Experimental Labs Workspace</sub> | `🔒 Private` | pnpm workspaces monorepo hosting `apps/portfolio` (`alvinmike.tech`) and `apps/labs` (`labs.alvinmike.tech`) built with Next.js 16, Three.js WebGL, Framer Motion & Appwrite Sites. | `TypeScript` `Next.js 16` `Three.js` `Appwrite`<br/>*(Updated Dec 2026)* |
 <!-- END_PROJECTS -->
