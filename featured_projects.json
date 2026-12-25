@@ -111,6 +111,19 @@
     "stack": ["TypeScript", "Next.js 16", "Three.js", "Appwrite"]
   },
   {
+    "id": "macvision",
+    "repo": "vrxmike/macvision",
+    "name": "macvision",
+    "badge": "Local macOS Apple Vision CLI & Python Toolkit",
+    "status": "building",
+    "stage": "🚧 Building",
+    "live_url": null,
+    "gist_id": "299303c77d5bfb8ff5d2e67f1d418dcc",
+    "gist_url": "https://gist.github.com/vrxmike/299303c77d5bfb8ff5d2e67f1d418dcc",
+    "highlights": "Local macOS CLI toolkit & Python library wrapping Apple's on-device Vision and Quartz/CoreImage frameworks for OCR, document table extraction, background removal, perceptual deduplication, and aesthetic/blur/exposure scoring — 100% on-device with zero cloud dependencies.",
+    "stack": ["Python", "Apple Vision", "PyObjC", "CoreImage", "Typer"]
+  },
+  {
     "id": "restinlovestevenmike",
     "repo": "vrxmike/RESTINLOVESTEVENMIKE",
     "name": "Steven O. Mike — In Loving Memory",
