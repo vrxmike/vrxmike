@@ -109,24 +109,24 @@ Building scalable, secure, cloud-native applications — from low-level systems 
 <!-- START_STATS -->
 | Metric | Count |
 | :--- | :--- |
-| 🔥 Total Contributions (Past Year) | 8,988 |
+| 🔥 Total Contributions (Past Year) | 9,005 |
 | 📚 Total Repositories | 143 |
-| ⭐ Total Stars | 47 |
+| ⭐ Total Stars | 48 |
 | 🍴 Total Forks | 5 |
-| 💻 Total Commits | 4978 |
+| 💻 Total Commits | 4996 |
 | 🔄 Pull Requests | 3871 |
 | 🐛 Issues Created | 40 |
 
 ### 🏆 Top Languages
 ```text
-Python       ████████░░░░░░░░░░░░  40.84%
-TypeScript   ████░░░░░░░░░░░░░░░░  24.53%
-HTML         ████░░░░░░░░░░░░░░░░  21.81%
+Python       ████████░░░░░░░░░░░░  40.80%
+TypeScript   ████░░░░░░░░░░░░░░░░  24.58%
+HTML         ████░░░░░░░░░░░░░░░░  21.79%
 JavaScript   █░░░░░░░░░░░░░░░░░░░   6.42%
 Go           ░░░░░░░░░░░░░░░░░░░░   1.13%
 ```
 
-*(Last updated: December 24, 2026 (inc. private))*
+*(Last updated: December 25, 2026 (inc. private))*
 <!-- END_STATS -->
 
 ### 🛡️ Engineering Insights
@@ -137,7 +137,7 @@ Go           ░░░░░░░░░░░░░░░░░░░░   1.13
 | Project | Scope & Stage | Architecture & Current Focus | Stack & Activity |
 | :--- | :--- | :--- | :--- |
 | **macvision**<br/><sub>Local macOS Apple Vision CLI & Python Toolkit</sub> | 📦 [**Source**](https://github.com/vrxmike/macvision)<br/>📐 [**Blueprint**](https://gist.github.com/vrxmike/299303c77d5bfb8ff5d2e67f1d418dcc)<br/>`🚧 Building`<br/>`🌐 Public` | Local macOS CLI toolkit & Python library wrapping Apple's on-device Vision and Quartz/CoreImage frameworks for OCR, document table extraction, background removal, perceptual deduplication, and aesthetic/blur/exposure scoring — 100% on-device with zero cloud dependencies. | `Python` `Apple Vision` `PyObjC` `CoreImage` `Typer`<br/>*(Updated Dec 2026)* |
-| **Steven O. Mike — In Loving Memory**<br/><sub>A Legacy of Light · Memorial & Eulogy</sub> | 🌐 **Live** *(temporarily disabled)*<br/>📐 [**Blueprint**](https://gist.github.com/vrxmike/2430a6b68275cd7106b896c1b7109878)<br/>`🚧 Building`<br/>`🔒 Private` | A personal memorial and eulogy tribute honoring my Late younger brother, Steven O. Mike, paired with an isolated `/shp` Next.js 16 App Router TypeScript tribute shop. | `HTML5` `Tailwind CSS` `Next.js 16` `TypeScript`<br/>*(Updated Nov 2026)* |
+| **Steven O. Mike — In Loving Memory**<br/><sub>A Legacy of Light · Memorial & Eulogy</sub> | 🌐 **Live** *(temporarily disabled)*<br/>📐 [**Blueprint**](https://gist.github.com/vrxmike/2430a6b68275cd7106b896c1b7109878)<br/>`🚧 Building`<br/>`🔒 Private` | A personal memorial and eulogy tribute honoring my Late younger brother, Steven O. Mike, paired with an isolated `/shp` Next.js 16 App Router TypeScript tribute shop. | `HTML5` `Tailwind CSS` `Next.js 16` `TypeScript`<br/>*(Updated Dec 2026)* |
 | **Trinity**<br/><sub>3D Spatial & Geospatial Interactive SPA</sub> | 🌐 [**Live**](https://trinity.appwrite.network/)<br/>📐 [**Blueprint**](https://gist.github.com/vrxmike/66eac17acf96ad1309ac96bd96dec0db)<br/>`🚧 Building`<br/>`🔒 Private` | Cinematic interactive SPA featuring a Three.js 3D spatial engine, GSAP motion transitions, Leaflet/Turf.js geospatial views, and Appwrite Sites deployment. | `HTML5` `Three.js` `GSAP` `Leaflet` `Appwrite`<br/>*(Updated May 2026)* |
 <!-- END_BUILDING -->
 
