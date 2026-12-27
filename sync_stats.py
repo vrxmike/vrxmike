@@ -380,16 +380,23 @@ def render_featured_projects(user_data: dict, status_filter: str = "production")
         if name:
             repos_by_name[name] = node
 
+    has_demo = any(p.get("demo_url") for p in filtered_projects)
+
     if status_filter == "building":
-        lines = [
-            "| Project | Scope & Stage | Architecture & Current Focus | Stack & Activity |",
-            "| :--- | :--- | :--- | :--- |"
-        ]
+        headers = ["Project", "Scope & Stage", "Architecture & Current Focus", "Stack & Activity"]
+        aligns = [":---", ":---", ":---", ":---"]
     else:
-        lines = [
-            "| System / Platform | Scope & Access | Architecture & Engineering Highlights | Stack & Activity |",
-            "| :--- | :--- | :--- | :--- |"
-        ]
+        headers = ["System / Platform", "Scope & Access", "Architecture & Engineering Highlights", "Stack & Activity"]
+        aligns = [":---", ":---", ":---", ":---"]
+
+    if has_demo:
+        headers.append("Demo")
+        aligns.append(":---:")
+
+    lines = [
+        f"| {' | '.join(headers)} |",
+        f"| {' | '.join(aligns)} |"
+    ]
 
     for p in filtered_projects:
         name = p.get("name", "")
@@ -450,7 +457,25 @@ def render_featured_projects(user_data: dict, status_filter: str = "production")
         if time_str:
             col_stack += f"<br/>*(Updated {time_str})*"
 
-        lines.append(f"| {col_system} | {col_access} | {col_highlights} | {col_stack} |")
+        row_cells = [col_system, col_access, col_highlights, col_stack]
+        if has_demo:
+            demo_url = p.get("demo_url")
+            if demo_url:
+                demo_alt = p.get("demo_alt", f"{name} demo")
+                demo_width = p.get("demo_width", 260)
+                link_target = live_url if (live_url and live_url_enabled) else (
+                    f"https://github.com/{repo_name}" if (not is_private and repo_name) else demo_url
+                )
+                col_demo = (
+                    f'<a href="{link_target}">'
+                    f'<img src="{demo_url}" alt="{demo_alt}" width="{demo_width}" />'
+                    f'</a>'
+                )
+            else:
+                col_demo = "—"
+            row_cells.append(col_demo)
+
+        lines.append(f"| {' | '.join(row_cells)} |")
 
     return "\n".join(lines) + "\n"
 

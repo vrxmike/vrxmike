@@ -120,6 +120,8 @@
     "live_url": null,
     "gist_id": "299303c77d5bfb8ff5d2e67f1d418dcc",
     "gist_url": "https://gist.github.com/vrxmike/299303c77d5bfb8ff5d2e67f1d418dcc",
+    "demo_url": "./assets/macvision-demo.gif",
+    "demo_alt": "macvision — Local Apple Vision & M2 AI Toolkit demo",
     "highlights": "Local macOS CLI toolkit & Python library wrapping Apple's on-device Vision and Quartz/CoreImage frameworks for OCR, document table extraction, background removal, perceptual deduplication, and aesthetic/blur/exposure scoring — 100% on-device with zero cloud dependencies.",
     "stack": ["Python", "Apple Vision", "PyObjC", "CoreImage", "Typer"]
   },
